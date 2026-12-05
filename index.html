@@ -82,42 +82,7 @@ margin-bottom: 30px;
 font-weight: normal;
 }
 
-/* 2. BLOQUES DE OBRA (Cuadrícula 2x2 + 1 centrado según el papel) */
-.obras-grid {
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 24px;
-margin-bottom: 24px;
-}
 
-.obra-centrada {
-display: flex;
-justify-content: center;
-}
-
-.obra-centrada .placeholder-box {
-width: calc(50% - 12px);
-box-sizing: border-box;
-}
-
-.placeholder-box {
-background-color: #F7EBED;
-border: 1px solid #E5CFD3;
-padding: 35px 20px;
-text-align: center;
-font-family: 'Helvetica Neue', Arial, sans-serif;
-font-size: 1.05rem;
-color: #0D1117;
-letter-spacing: 0.08em;
-text-decoration: none;
-display: block;
-transition: background-color 0.3s, border-color 0.3s;
-}
-
-
-placeholder-box:hover {background-color: #f0dde0;
-border-color: #B59A9E;
-}
 
 /* 3. BIOGRAFÍA (Intacta con foto a la izq y texto a la der) */
 .bio-grid {
@@ -144,7 +109,43 @@ text-align: justify;
 /* ENLACE A CV EN PDF (Centrado debajo de la biografía) */
 .cv-container {
 text-align: center;
-margin-top: 40px;
+margin-top: 40p/* 2. BLOQUES DE OBRA (Rectángulos más compactos y letras más grandes) */.obras-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(220px, 320px)); /* Limita el ancho de cada rectángulo */
+justify-content: center; /* Centra las dos columnas en la pantalla */
+gap: 20px;
+margin-bottom: 20px;
+}
+
+.obra-centrada {
+display: flex;
+justify-content: center;
+}
+
+.obra-centrada .placeholder-box {
+width: 100%;
+max-width: 320px; /* Mismo ancho exacto que los rectángulos de arriba */
+box-sizing: border-box;
+}
+
+.placeholder-box {
+background-color: #F7EBED;
+border: 1px solid #E5CFD3;
+padding: 18px 20px; /* Reduce el alto del rectángulo (antes era 35px) */
+text-align: center;
+font-family: 'Georgia', serif; /* O mantenlo en 'Helvetica Neue', Arial, sans-serif si prefieres */
+font-size: 1.3rem; /* Agranda el tamaño de la letra (antes era 1.05rem) */
+color: #0D1117;
+letter-spacing: 0.05em;
+text-decoration: none;
+display: block;
+transition: background-color 0.3s, border-color 0.3s;
+}
+
+.placeholder-box:hover {
+background-color: #f0dde0;
+border-color: #B59A9E;
+}x;
 }
 
 .cv-link {
@@ -228,7 +229,7 @@ line-height: 1.6;
 grid-template-columns: 1fr;
 }
 .obra-centrada .placeholder-box {
-width: 100%;
+max-width: 100%;
 }
 .bio-grid {
 grid-template-columns: 1fr;
