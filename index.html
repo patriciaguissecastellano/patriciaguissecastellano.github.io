@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Patricia Guisse Castellano - Artista Visual y Escritora</title>
+<title>Patricia Guisse Castellano - Artista Multidisciplinaria y Escritora</title>
 <style>
 body {
 font-family: 'Georgia', serif;
@@ -16,7 +16,7 @@ padding: 0;
 line-height: 1.6;
 }
 
-/* 1. ENCABEZADO (Según dibujo: Título a la izq, Contacto a la der, Subtítulo debajo) */
+/* 1. ENCABEZADO */
 header {
 max-width: 1000px;
 margin: 0 auto;
@@ -32,8 +32,8 @@ flex-wrap: wrap;
 }
 
 header h1 {
-font-family:'Georgia',serif;
-font-style:italic;
+font-family: 'Georgia', serif;
+font-style: italic;
 font-size: 2.8rem;
 letter-spacing: 0.03em;
 font-weight: normal;
@@ -42,27 +42,64 @@ color: #0D1117;
 }
 
 .subtitulo {
-font-family: 'Georgia',serif;
-font-style:normal;
+font-family: 'Georgia', serif;
+font-style: normal;
 font-size: 1.25rem;
 letter-spacing: 0.15em;
 color: #0D1117;
 margin: 8px 0 0 0;
 }
 
+nav {
+display: flex;
+align-items: baseline;
+gap: 25px;
+}
+
 nav a {
-font-family: 'Georgia',serif;
+font-family: 'Georgia', serif;
+font-style: italic;
 font-size: 1.15rem;
 letter-spacing: 0.1em;
 color: #0D1117;
 text-decoration: none;
-margin-left: 25px;
 transition: color 0.3s;
 }
 
 nav a:hover {
 color: #0D1117;
 border-bottom: 1px solid #960018;
+}
+
+/* INTERRUPTOR DE IDIOMA ES | EN */
+.lang-switch {
+font-family: 'Georgia', serif;
+font-size: 1rem;
+letter-spacing: 0.08em;
+color: #0D1117;
+}
+
+.lang-btn {
+background: none;
+border: none;
+font-family: 'Georgia', serif;
+font-size: 1rem;
+letter-spacing: 0.08em;
+color: #0D1117;
+cursor: pointer;
+padding: 0 3px;
+opacity: 0.55;
+transition: opacity 0.3s;
+}
+
+.lang-btn.active {
+opacity: 1;
+font-style: italic;
+border-bottom: 1px solid #0D1117;
+}
+
+.lang-btn:hover {
+opacity: 1;
 }
 
 main {
@@ -77,16 +114,17 @@ border-bottom: 1px solid #B59A9E;
 }
 
 h2 {
-font-family: 'Georgia',serif;
+font-family: 'Georgia', serif;
 font-style: italic;
-font-size: 1.15rem;
-letter-spacing: 0.18em;
+font-size: 1.5rem;
+letter-spacing: 0.05em;
 color: #0D1117;
 margin-bottom: 30px;
 font-weight: normal;
 }
 
-/* 2. BLOQUES DE OBRA */.obras-grid {
+/* 2. BLOQUES DE OBRA */
+.obras-grid {
 display: grid;
 grid-template-columns: repeat(2, minmax(240px, 340px));
 justify-content: center;
@@ -110,11 +148,11 @@ background-color: #F7EBED;
 border: 1px solid #E5CFD3;
 padding: 26px 20px;
 text-align: center;
-font-family: 'Georgia',serif;
-font-style:italic;
-font-size: 1.35rem;
+font-family: 'Georgia', serif;
+font-style: italic;
+font-size: 1.45rem;
 color: #0D1117;
-letter-spacing: 0.08em;
+letter-spacing: 0.03em;
 text-decoration: none;
 display: block;
 transition: background-color 0.3s, border-color 0.3s;
@@ -125,7 +163,7 @@ background-color: #f0dde0;
 border-color: #B59A9E;
 }
 
-/* 3. BIOGRAFÍA (Intacta con foto a la izq y texto a la der) */
+/* 3. BIOGRAFÍA */
 .bio-grid {
 display: grid;
 grid-template-columns: 260px 1fr;
@@ -147,53 +185,17 @@ font-size: 1.15rem;
 text-align: justify;
 }
 
-/* ENLACE A CV EN PDF (Centrado debajo de la biografía) */
+/* ENLACE A CV EN PDF */
 .cv-container {
 text-align: center;
-margin-top: 40p/* 2. BLOQUES DE OBRA (Rectángulos más compactos y letras más grandes) */.obras-grid {
-display: grid;
-grid-template-columns: repeat(2, minmax(220px, 320px)); /* Limita el ancho de cada rectángulo */
-justify-content: center; /* Centra las dos columnas en la pantalla */
-gap: 20px;
-margin-bottom: 20px;
-}
-
-.obra-centrada {
-display: flex;
-justify-content: center;
-}
-
-.obra-centrada .placeholder-box {
-width: 100%;
-max-width: 320px; /* Mismo ancho exacto que los rectángulos de arriba */
-box-sizing: border-box;
-}
-
-.placeholder-box {
-background-color: #F7EBED;
-border: 1px solid #E5CFD3;
-padding: 18px 20px; /* Reduce el alto del rectángulo (antes era 35px) */
-text-align: center;
-font-family: 'Georgia', serif; 
-font-size: 1.3rem; /* Agranda el tamaño de la letra (antes era 1.05rem) */
-color: #0D1117;
-letter-spacing: 0.05em;
-text-decoration: none;
-display: block;
-transition: background-color 0.3s, border-color 0.3s;
-}
-
-.placeholder-box:hover {
-background-color: #f0dde0;
-border-color: #B59A9E;
-}x;
+margin-top: 40px;
 }
 
 .cv-link {
-font-family: 'Georgia',serif;
+font-family: 'Georgia', serif;
 font-style: italic;
-font-size: 1rem;
-letter-spacing: 0.12em;
+font-size: 1.1rem;
+letter-spacing: 0.08em;
 color: #006D77;
 text-decoration: none;
 border-bottom: 1px solid #006D77;
@@ -205,12 +207,12 @@ color: #0D1117;
 border-bottom-color: #0D1117;
 }
 
-/* 4. PIE DE PÁGINA Y CONTACTO (Disposición del dibujo, tamaño equilibrado) */
+/* 4. PIE DE PÁGINA Y CONTACTO */
 footer {
 max-width: 1000px;
 margin: 0 auto;
 padding: 45px 25px 60px;
-font-family: 'Georgia',serif;
+font-family: 'Helvetica Neue', Arial, sans-serif;
 color: #0D1117;
 }
 
@@ -223,6 +225,8 @@ gap: 30px;
 }
 
 .contacto-bloque h2 {
+font-family: 'Georgia', serif;
+font-style: italic;
 font-size: 1.05rem;
 letter-spacing: 0.15em;
 margin-top: 0;
@@ -247,16 +251,18 @@ text-align: right;
 }
 
 .taller-bloque h3 {
-font-family:'Georgia',serif;
+font-family: 'Georgia', serif;
 font-style: italic;
 font-size: 1.05rem;
 font-weight: normal;
 letter-spacing: 0.15em;
-margin: 0 0 10px 0;
+margin: 0 0 14px 0;
+color: #0D1117;
 }
 
 .taller-bloque p {
-font-size: 0.98rem;margin: 0;
+font-size: 0.98rem;
+margin: 0;
 line-height: 1.6;
 }
 
@@ -267,7 +273,7 @@ font-size: 0.88rem;
 line-height: 1.6;
 }
 
-/*ADAPTACIÓN PARA CELULARES */
+/* ADAPTACIÓN PARA CELULARES */
 @media (max-width: 720px) {
 .obras-grid {
 grid-template-columns: 1fr;
@@ -283,95 +289,86 @@ max-width: 280px;
 }
 nav {
 margin-top: 15px;
-}
-nav a {
-margin-left: 0;
-margin-right: 15px;
+gap: 18px;
 }
 .taller-bloque {
 text-align: left;
 }
 }
-
 </style>
 </head>
 <body>
-
-<!-- 1. ENCABEZADO -->
-<header>
+<!-- 1. ENCABEZADO --><header>
 <div class="header-top">
 <h1>Patricia Guisse Castellano</h1>
 <nav>
-<a href="#contacto">Contacto</a>
+<a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+<span class="lang-switch">
+<button class="lang-btn active" id="btn-es" onclick="setLanguage('es')">ES</button> |
+<button class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+</span>
 </nav>
 </div>
-<p class="subtitulo">Artista Multidisciplinaria y Escritora</p>
+<p class="subtitulo" data-es="Artista Multidisciplinaria y Escritora" data-en="Multidisciplinary Visual Artist and Writer">Artista Multidisciplinaria y Escritora</p>
 </header>
 
 <main>
-<!-- 2. BLOQUES DE OBRA (Disposición 2x2 + 1) -->
+<!-- 2. BLOQUES DE OBRA -->
 <section id="obra">
 <div class="obras-grid">
-<a href="#" class="placeholder-box">Los hilos que ven</a>
-<a href="#" class="placeholder-box">Mar de colores</a>
-<a href="#" class="placeholder-box">Vetas nobles</a>
-<a href="#" class="placeholder-box">La mirada en luz</a>
+<a href="#" class="placeholder-box" data-es="Los hilos que ven" data-en="The Threads That See">Los hilos que ven</a>
+<a href="#" class="placeholder-box" data-es="Mar de colores" data-en="Sea of Colors">Mar de colores</a>
+<a href="#" class="placeholder-box" data-es="Vetas nobles" data-en="Noble Veins">Vetas nobles</a>
+<a href="#" class="placeholder-box" data-es="La mirada en luz" data-en="The Gaze in Light">La mirada en luz</a>
 </div>
 
 <div class="obra-centrada">
-<a href="#" class="placeholder-box">El canto del autor</a>
+<a href="#" class="placeholder-box" data-es="El canto del autor" data-en="The Author's Song">El canto del autor</a>
 </div>
 </section>
 
-<!-- 3. BIOGRAFÍA (Texto original intacto) -->
+<!-- 3. BIOGRAFÍA -->
 <section id="biografia">
-<h2>Biografía</h2>
+<h2 data-es="Biografía" data-en="Biography">Biografía</h2>
 <div class="bio-grid">
 <div>
 <img src="perfil.jpg" alt="Patricia Guisse Castellano">
 </div>
 <div class="bio-text">
+<div class="lang-es">
 <p><strong>Patricia Guisse Castellano</strong> (Lima, Perú) es una artista visual multidisciplinaria y escritora cuya obra articula el cruce entre la palabra poética, la materia orgánica y la figuración contemporánea. Egresada con mención especial de la Escuela Nacional Superior Autónoma de Bellas Artes del Perú (ENSABAP), desarrolló allí un singular canon figurativo de cuatro cabezas y media que atraviesa su mirada plástica.</p>
-
 <p>Desde una práctica que dialoga entre Lima y Chincha, su investigación estética abarca el arte textil-resignificando el crochet desde una comprensión estructural de las técnicas ancestrales andinas y de la textilería de la cultura Paracas-, la pintura-collage, la escultura, la instalación, la fotografía y la escritura. Su formación en artes plásticas y literatura en el Museo de Arte de Lima (MALI), junto con estudios de semiótica de la imagen, papelería artesanal, procesos cerámicos de fuego y textilería milenaria en espacios como la PUCP, sostienen una poética personal centrada en la memoria material y la transformación de los soportes.</p>
-
 <p>A lo largo de su trayectoria ha participado en la Semana del Arte de Lima, Open Barranco, Salones Nacionales de Escultura en Trujillo y Puno, así como en muestras binacionales Perú–México y Perú–Bolivia. En el ámbito internacional, ha participado durante cuatro años consecutivos en el Encuentro de Arte Textil (EAT) en Buenos Aires, Argentina, y ha sido seleccionada para la <strong>Perú Bienal 2027</strong>. Su obra fotográfica forma parte de la colección permanente del Centro Cultural San Ángel en la Ciudad de México.</p>
-
 <p>En el campo literario, colabora desde 2016 con la Sociedad Literaria Amantes del País —institución que le otorgó el reconocimiento como Mejor Artista Textil del Año— y ha publicado cuentos, poesía y microrrelatos en antologías internacionales como <em>Grito de Mujer</em> y Editorial Vicio Perpetuo, además de revistas como <em>Monolito</em> (México) y <em>Azahar</em> (España), siendo su obra breve objeto de estudio académico en España.</p>
 </div>
-</div>
 
-<!-- ENLACE A CV EN PDF -->
-<div class="cv-container">
-<a href="cv.pdf" target="_blank" class="cv-link">ENLACE A CV EN PDF</a>
-</div>
-</section>
-</main>
+Usa el código con precaución.
+Patricia Guisse Castellano (Lima, Peru) is a multidisciplinary visual artist and writer whose work articulates the intersection between poetic word, organic matter, and contemporary figuration. Graduating with special honors from the National Autonomous School of Fine Arts of Peru (ENSABAP), she developed a singular four-and-a-half-head figurative canon that permeates her visual perspective.
+Through a practice in constant dialogue between Lima and Chincha, her aesthetic research encompasses textile art—re-signifying crochet from a structural understanding of ancestral Andean techniques and Paracas culture textiles—alongside painting-collage, sculpture, installation, photography, and writing. Her training in visual arts and literature at the Lima Art Museum (MALI), together with studies in image semiotics, handmade papermaking, wood-fired ceramic processes, and ancient textiles at institutions such as PUCP, sustains a personal poetics centered on material memory and the transformation of mediums.
+Throughout her career, she has participated in Lima Art Week, Open Barranco, National Sculpture Salons in Trujillo and Puno, as well as binational Peru–Mexico and Peru–Bolivia exhibitions. Internationally, she has exhibited for four consecutive years at the Textile Art Encounter (EAT) in Buenos Aires, Argentina, and has been selected for the Peru Biennial 2027. Her photographic work is part of the permanent collection of the Centro Cultural San Ángel in Mexico City.
+In the literary field, she has collaborated since 2016 with the Sociedad Literaria Amantes del País—an institution that honored her as Best Textile Artist of the Year—and has published short stories, poetry, and flash fiction in international anthologies such as Grito de Mujer and Editorial Vicio Perpetuo, as well as journals including Monolito (Mexico) and Azahar (Spain), with her short fiction being the subject of academic study in Spain.
+ENLACE A CV EN PDF
 
-<!-- 4. CONTACTO Y PIE DE PÁGINA -->
-<footer id="contacto">
-<div class="footer-top">
-<div class="contacto-bloque">
-<h2>Contacto</h2>
-<p><a href="mailto:patriciaguissecastellano@proton.me">patriciaguissecastellano@proton.me</a></p>
-<p>
-<em style="font-family:'Georgia', serif; letter- spacing: 0.12em;">Audiovisuales:</em> <br>
-  <a href="https://vimeo.com" target="_blank">https://vimeo.com</a>
-</p>
-</div>
+Contacto
+patriciaguissecastellano@proton.me
 
-<div class="taller-bloque">
-<h3>Taller</h3>
-<p>Chincha - Ica<br>Perú</p>
-</div>
-</div>
+Taller
+Chincha - Ica
+Perú
+© 2026 Patricia Guisse Castellano. Todos los derechos reservados.
+Queda prohibida la reproducción, distribución, comunicación pública o transformación total o parcial de las obras visuales, fotografías y textos contenidos en este sitio sin la autorización expresa y por escrito de la autora.
+function setLanguage(lang) {
+document.documentElement.lang = lang;
+document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+const elements = document.querySelectorAll('[data-es][data-en]');
+elements.forEach(el => {
+el.innerHTML = el.getAttribute('data-' + lang);
+});
+document.querySelector('.lang-es').style.display = (lang === 'es') ? 'block' : 'none';
+document.querySelector('.lang-en').style.display = (lang === 'en') ? 'block' : 'none';
+}
 
-<div class="copyright">
-<p style="margin: 0;">© 2026 Patricia Guisse Castellano. Todos los derechos reservados.</p>
-<p style="margin: 6px 0 0 0;">Queda prohibida la reproducción, distribución, comunicación pública o transformación total o parcial de las obras visuales, fotografías y textos contenidos en este sitio sin la autorización expresa y por escrito de la autora.</p>
-</div>
-</footer>
-
-</body>
-</html>
-
+<FollowUp>
+Copia este bloque completo, reemplaza tu `index.html` en GitHub y dime si **ya te funcionó el interruptor `ES | EN`** al hacer clic en **EN**.
+</FollowUp>
