@@ -40,7 +40,8 @@ color: #0D1117;
 }
 
 .subtitulo {
-font-family: 'Helvetica Neue', Arial, sans-serif;
+font-family: 'Georgia',serif;
+font-style:italic;
 font-size: 1.25rem;
 letter-spacing: 0.12em;
 color: #0D1117;
@@ -48,7 +49,7 @@ margin: 8px 0 0 0;
 }
 
 nav a {
-font-family: 'Helvetica Neue', Arial, sans-serif;
+font-family: 'Georgia',serif;
 font-size: 1.15rem;
 letter-spacing: 0.1em;
 color: #0D1117;
@@ -74,7 +75,7 @@ border-bottom: 1px solid #B59A9E;
 }
 
 h2 {
-font-family: 'Helvetica Neue', Arial, sans-serif;
+font-family: 'Georgia',serif;
 font-size: 1.15rem;
 letter-spacing: 0.18em;
 color: #0D1117;
@@ -82,12 +83,13 @@ margin-bottom: 30px;
 font-weight: normal;
 }
 
-/* 2. BLOQUES DE OBRA (Cuadrícula 2x2 + 1 centrado según el papel) */
-.obras-grid {
+
+/* 2. BLOQUES DE OBRA (Rectángulos más compactos y letras más grandes) */.obras-grid {
 display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 24px;
-margin-bottom: 24px;
+grid-template-columns: repeat(2, minmax(220px, 320px)); /* Limita el ancho de cada rectángulo */
+justify-content: center; /* Centra las dos columnas en la pantalla */
+gap: 20px;
+margin-bottom: 20px;
 }
 
 .obra-centrada {
@@ -96,29 +98,29 @@ justify-content: center;
 }
 
 .obra-centrada .placeholder-box {
-width: calc(50% - 12px);
+width: 100%;
+max-width: 320px; /* Mismo ancho exacto que los rectángulos de arriba */
 box-sizing: border-box;
 }
 
 .placeholder-box {
 background-color: #F7EBED;
 border: 1px solid #E5CFD3;
-padding: 35px 20px;
+padding: 18px 20px; /* Reduce el alto del rectángulo (antes era 35px) */
 text-align: center;
-font-family: 'Helvetica Neue', Arial, sans-serif;
-font-size: 1.05rem;
+font-family: 'Georgia', serif; 
+font-size: 1.3rem; /* Agranda el tamaño de la letra (antes era 1.05rem) */
 color: #0D1117;
-letter-spacing: 0.08em;
+letter-spacing: 0.05em;
 text-decoration: none;
 display: block;
 transition: background-color 0.3s, border-color 0.3s;
 }
 
-
-placeholder-box:hover {background-color: #f0dde0;
+.placeholder-box:hover {
+background-color: #f0dde0;
 border-color: #B59A9E;
 }
-
 /* 3. BIOGRAFÍA (Intacta con foto a la izq y texto a la der) */
 .bio-grid {
 display: grid;
@@ -148,7 +150,8 @@ margin-top: 40px;
 }
 
 .cv-link {
-font-family: 'Helvetica Neue', Arial, sans-serif;
+font-family: 'Georgia',serif;
+font-style: italic;
 font-size: 1rem;
 letter-spacing: 0.12em;
 color: #006D77;
@@ -167,7 +170,8 @@ footer {
 max-width: 1000px;
 margin: 0 auto;
 padding: 45px 25px 60px;
-font-family: 'Helvetica Neue', Arial, sans-serif;
+font-family: 'Georgia',serif;
+font-style:italic;
 color: #0D1117;
 }
 
@@ -310,12 +314,17 @@ text-align: left;
 <p><a href="mailto:patriciaguissecastellano@proton.me">patriciaguissecastellano@proton.me</a></p>
 <p>
 Audiovisuales:<br>
+font-family: 'Georgia',serif;
+font-style:italic;
+
 <a href="https://vimeo.com" target="_blank">https://vimeo.com</a>
 </p>
 </div>
 
 <div class="taller-bloque">
 <h3>Taller</h3>
+font-family: 'Georgia',serif;
+font-style:italic;
 <p>Chincha - Ica<br>Perú</p>
 </div>
 </div>
